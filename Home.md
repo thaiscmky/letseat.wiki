@@ -1,1 +1,6 @@
-Welcome to the letseat wiki!
+Welcome to the _Let's Eat_ wiki!
+
+##Team Members##
+* **Frontend**: The, Vinanti
+* **Backend**:  Rohan, Yewbdar, Thais
+* **Scrum Master**: Thais
