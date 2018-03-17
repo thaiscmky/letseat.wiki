@@ -4,3 +4,6 @@ Welcome to the _Let's Eat_ wiki!
 * **Frontend**: The, Vinanti
 * **Backend**:  Rohan, Yewbdar, Thais
 * **Scrum Master**: Thais
+
+## API Access list
+Available in private link shared on slack
