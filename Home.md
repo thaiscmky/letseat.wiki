@@ -7,3 +7,7 @@ Welcome to the _Let's Eat_ wiki!
 
 ## API Access list
 Available in private link shared on slack
+
+## App email
+yummy@*******.info
+* Access inbox at **webmail.**[scrumaster-first-and-last-name]**.info**
