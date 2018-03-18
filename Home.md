@@ -9,5 +9,5 @@ Welcome to the _Let's Eat_ wiki!
 Available in private link shared on slack
 
 ## App email
-yummy@*******.info
+yummy@[scrumaster-first-and-last].info
 * Access inbox at **webmail.**[scrumaster-first-and-last-name]**.info**
